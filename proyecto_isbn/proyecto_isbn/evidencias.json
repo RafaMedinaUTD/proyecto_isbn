@@ -1,0 +1,12 @@
+{
+  "coverage_lines": null,
+  "coverage_branches": null,
+  "tests_total": null,
+  "tests_passed": null,
+  "ci_status": "not_run",
+  "properties_implemented": [
+    "normalize_idempotent",
+    "format_equivalence"
+  ],
+  "notes": "ejecutar localmente o en CI para rellenar métricas reales"
+}
